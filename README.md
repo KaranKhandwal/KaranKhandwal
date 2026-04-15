@@ -24,5 +24,5 @@ Python | Flask | APIs | SEO | Google Ads | Meta Ads
 
 ## 📫 Contact Me
 - LinkedIn: https://www.linkedin.com/in/karan-khandwal-6a6477300/
-- Email: Digitalk@gmail.com
+- Email: Digitalkarank@gmail.com
 - Portfolio: https://karankhandwal.github.io/AI-Marketing/
