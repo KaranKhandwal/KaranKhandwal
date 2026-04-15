@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Karan 👋
 
-<!--
-**KaranKhandwal/KaranKhandwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 AI Developer + Performance Marketer  
+📍 India  
 
-Here are some ideas to get you started:
+## 💼 What I Do
+- Build SEO & Marketing Automation Tools
+- Run Performance Marketing Campaigns
+- Create AI-powered solutions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- 🔍 Keyword Rank Tracker
+- 🤖 AI Content Generator
+- 📊 SEO Analyzer Tool
+
+## 🛠 Tech Stack
+Python | Flask | APIs | SEO | Google Ads | Meta Ads
+
+## 📈 Marketing Skills
+- Performance Marketing
+- Facebook Ads / Google Ads
+- Conversion Tracking
+- Funnel Optimization
+
+## 📫 Contact Me
+- LinkedIn: https://www.linkedin.com/in/karan-khandwal-6a6477300/
+- Email: Digitalk@gmail.com
+- Portfolio: https://karankhandwal.github.io/AI-Marketing/
